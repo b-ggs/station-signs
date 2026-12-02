@@ -9,7 +9,10 @@
           "mcp",
           "--connect",
           "127.0.0.1:7979"
-        ]
+        ],
+        "environment": {
+          "VECTORCRAFT_CONTROL_TOKEN_FILE": "{env:HOME}/.config/vectorcraft/control-token"
+        }
       }
     }
   }

@@ -6,7 +6,7 @@ Guidance for AI agents working in this repo.
 
 Recreations of train station signs that are **personally significant to the user**, from rail
 systems in different countries. The first is Bangkok BTS, and Japanese and Taiwanese stations
-are coming next. They're designed in **VectorCraft** (v0.24.1, `/Applications/VectorCraft.app`).
+are coming next. They're designed in **VectorCraft** (v0.25.1, `/Applications/VectorCraft.app`).
 Agents build artwork **live in the user's running VectorCraft window**, so the user can watch,
 hand-edit, and steer as the work happens.
 
@@ -24,10 +24,17 @@ unless the user asks. Live mode has two parts:
 1. **The app, started with its control server on port 7979:**
 
    ```sh
-   open -a VectorCraft --args --control 7979
+   open -a VectorCraft --args --control 7979 --control-token-file ~/.config/vectorcraft/control-token
    ```
 
-   If VectorCraft is already open without `--control`, ask the user to quit it and relaunch with
+   Since 0.25 the control channel needs a shared token. It lives in
+   `~/.config/vectorcraft/control-token` (mode 600, outside the repo, never committed), and
+   `.mcp.json` / `opencode.json` pass the same file to the MCP server as
+   `VECTORCRAFT_CONTROL_TOKEN_FILE`. Keep `vectorcraft-cli` at the app's version
+   (`brew upgrade vectorcraft-cli`). A mismatch or a missing token shows up as
+   `authentication required` or a closed MCP connection.
+
+   If VectorCraft is already open without `--control` or the token, ask the user to quit it and relaunch with
    the command above. Don't kill the app yourself, because it may hold unsaved work.
    Check that the server is up with:
 
@@ -38,7 +45,7 @@ unless the user asks. Live mode has two parts:
 2. **The MCP server**, registered in `.mcp.json` as `vectorcraft`:
 
    ```sh
-   vectorcraft-cli mcp --connect 127.0.0.1:7979
+   VECTORCRAFT_CONTROL_TOKEN_FILE=~/.config/vectorcraft/control-token vectorcraft-cli mcp --connect 127.0.0.1:7979
    ```
 
    Pass `--connect` explicitly. With it, the server fails with `Connection refused` when the

@@ -25,7 +25,7 @@ the world. They're built in **VectorCraft**, with an AI agent drawing live in th
 
 ## Requirements
 
-- VectorCraft 0.24.1 (desktop app) and `vectorcraft-cli`
+- VectorCraft 0.25.1 (desktop app) and `vectorcraft-cli` at the same version
 - [uv](https://docs.astral.sh/uv/) for the occasional Python helper (image measuring and color
   sampling)
 - Whatever fonts a sign's design spec calls for. The Bangkok BTS signs use Thonburi and Helvetica
@@ -44,10 +44,11 @@ the world. They're built in **VectorCraft**, with an AI agent drawing live in th
 
 ## Working on a sign
 
-1. Start VectorCraft with its control server:
+1. Start VectorCraft with its control server and token (create the token once with
+   `mkdir -p ~/.config/vectorcraft && openssl rand -hex 32 > ~/.config/vectorcraft/control-token && chmod 600 ~/.config/vectorcraft/control-token`):
 
    ```sh
-   open -a VectorCraft --args --control 7979
+   open -a VectorCraft --args --control 7979 --control-token-file ~/.config/vectorcraft/control-token
    ```
 
 2. Open this folder in Claude Code (or another agent) and approve the `vectorcraft` MCP server

@@ -2,7 +2,10 @@
   "mcpServers": {
     "vectorcraft": {
       "command": "vectorcraft-cli",
-      "args": ["mcp", "--connect", "127.0.0.1:7979"]
+      "args": ["mcp", "--connect", "127.0.0.1:7979"],
+      "env": {
+        "VECTORCRAFT_CONTROL_TOKEN_FILE": "${HOME}/.config/vectorcraft/control-token"
+      }
     }
   }
 }
