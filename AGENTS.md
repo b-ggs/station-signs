@@ -229,6 +229,7 @@ system, record it in that spec.
 | Singapore MRT | [`stations/rochor/AGENTS.md`](stations/rochor/AGENTS.md) |
 | New York City Subway (NYCTA) | [`stations/prospect-av/AGENTS.md`](stations/prospect-av/AGENTS.md) |
 | Manila LRT Line 1 | [`stations/vito-cruz/AGENTS.md`](stations/vito-cruz/AGENTS.md) |
+| Istanbul Metro (M11) | [`stations/istanbul-airport/AGENTS.md`](stations/istanbul-airport/AGENTS.md) |
 
 When starting a station on a new system, write its spec in that station's `AGENTS.md`, built
 from straight-on reference photos, the way the BTS spec was. Ask the user for photos if there
