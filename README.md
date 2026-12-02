@@ -5,7 +5,7 @@ the world. They're built in **VectorCraft**, with an AI agent drawing live in th
 
 ## Stations
 
-| Sign | Station | City, Country | Visited |
+| Sign | Station | City, Country | Date |
 |---|---|---|---|
 | <a href="stations/formosa-boulevard/"><img src="stations/formosa-boulevard/formosa-boulevard.svg" alt="Formosa Boulevard, Entrance 1 sign" width="240"></a> | [Formosa Boulevard](stations/formosa-boulevard/) | Kaohsiung, Taiwan | Oct 2026 |
 | <a href="stations/akihabara/"><img src="stations/akihabara/akihabara.svg" alt="Akihabara, station name sign" width="240"></a> | [Akihabara](stations/akihabara/) | Tokyo, Japan | Sep 2026 |
@@ -22,6 +22,7 @@ the world. They're built in **VectorCraft**, with an AI agent drawing live in th
 | <a href="stations/roma-termini/"><img src="stations/roma-termini/roma-termini.svg" alt="Roma Termini entrance sign" width="240"></a> | [Roma Termini](stations/roma-termini/) | Rome, Italy | Sep 2024 |
 | <a href="stations/sutthisan/"><img src="stations/sutthisan/sutthisan-compact.svg" alt="Sutthisan, compact Exit 4 sign" width="240"></a> | [Sutthisan](stations/sutthisan/) | Bangkok, Thailand | Mar 2024 |
 | <a href="stations/prospect-av/"><img src="stations/prospect-av/prospect-av.svg" alt="Prospect Av entrance sign for Manhattan and Queens" width="240"></a> | [Prospect Av](stations/prospect-av/) | New York City, USA | May 2019 |
+| <a href="stations/vito-cruz/"><img src="stations/vito-cruz/vito-cruz.svg" alt="Vito Cruz station name sign" width="240"></a> | [Vito Cruz](stations/vito-cruz/) | Manila, Philippines | 2012–2016 |
 
 ## Requirements
 

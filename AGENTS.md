@@ -157,13 +157,13 @@ vectorcraft-cli info FILE
 ## Repo layout
 
 - `README.md`: a short overview for people. When you add a station, add a row to its table, which
-  has four columns: `Sign | Station | City, Country | Visited`.
+  has four columns: `Sign | Station | City, Country | Date`.
   - **Sign:** a thumbnail of the station's SVG, linked to its folder:
     `<a href="stations/<slug>/"><img src="stations/<slug>/<slug>.svg" alt="…" width="240"></a>`
   - **Station:** the station name, linked to its folder.
-  - **Visited:** a short month and year, for example "Apr 2026". Ask the user when they visited;
-    don't guess.
-  - Keep the rows in order of visit, earliest first, and insert a new station where its date falls.
+  - **Date:** the date or period of the user's personal connection to the station, for example
+    "Apr 2026" or "2012–2016". Ask if the timing isn't known; don't guess.
+  - Keep the rows in date order, newest first, and insert a new station where its date falls.
 - `AGENTS.md`: this file. It holds guidance shared by every station, and an index of the rail
   system specs.
 - `.mcp.json`: registers the `vectorcraft` MCP server (live mode)
@@ -189,8 +189,8 @@ vectorcraft-cli info FILE
     and don't mention print or stickers. The first one is Artis, which keeps only the occupied
     row of line slots and its rules.
   - `README.md`: a short overview for people, with the station name in English and the local
-    script, the city and country, line, code and neighbors, when the user visited and who with
-    (one line, for example "Visited in March 2026 with Clark and Paul."; ask, don't guess), the
+    script, the city and country, line, code and neighbors, the user's personal connection
+    (one line; include who was there if the user says), the
     AI model that built it on its own line right after that (for example "Built in VectorCraft
     by **Claude Opus 5.5**."; use your own model name), which sign it is (for example "Platform 2") and brief design notes. Keep it simple, with no signs
     table. The full decision log goes in `AGENTS.md`, not here.
@@ -228,6 +228,7 @@ system, record it in that spec.
 | Roma Termini (Grandi Stazioni) | [`stations/roma-termini/AGENTS.md`](stations/roma-termini/AGENTS.md) |
 | Singapore MRT | [`stations/rochor/AGENTS.md`](stations/rochor/AGENTS.md) |
 | New York City Subway (NYCTA) | [`stations/prospect-av/AGENTS.md`](stations/prospect-av/AGENTS.md) |
+| Manila LRT Line 1 | [`stations/vito-cruz/AGENTS.md`](stations/vito-cruz/AGENTS.md) |
 
 When starting a station on a new system, write its spec in that station's `AGENTS.md`, built
 from straight-on reference photos, the way the BTS spec was. Ask the user for photos if there
