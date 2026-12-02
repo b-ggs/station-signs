@@ -1,7 +1,7 @@
 # Vilnius railway station
 
 - **City, country:** Vilnius, Lithuania
-- **Visited:** August 2025 with David
+- **Visited:** August 2024 with David
 - **System and spec:** Lithuanian Railways (LTG). Uses “Design spec: LTG station facade sign”
   below.
 - **Names:** Vilnius railway station (English), Vilniaus geležinkelio stotis (Lithuanian).

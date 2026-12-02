@@ -4,7 +4,7 @@
 
 Vilnius, Lithuania. The city's main railway station, served by LTG Link.
 
-Visited in August 2025 with David.
+Visited in August 2024 with David.
 
 Built in VectorCraft by **GPT-6.2 Sol**.
 
